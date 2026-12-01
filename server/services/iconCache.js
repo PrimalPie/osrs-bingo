@@ -86,6 +86,7 @@ const BOSS_ICONS = {
   'Theatre of Blood (Hard Mode)':      'game_icon_theatreofbloodhardmode.png',
   'Tombs of Amascut (Expert Mode)':    'game_icon_tombsofamascutexpertmode.png',
   'Chambers of Xeric (Challenge Mode)': 'game_icon_chambersofxericchallengemode.png',
+  'The Fractured Archive':    'game_icon_thefracturedarchive.png',
 };
 
 const SKILL_ICONS = {

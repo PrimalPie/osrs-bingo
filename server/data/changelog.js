@@ -1,5 +1,12 @@
 const CHANGELOG = [
   {
+    date: '2026-12-01',
+    entries: [
+      { type: 'feature', description: 'Added The Fractured Archive raid to the boss list, with its icon and WiseOldMan KC tracking (the_fractured_archive).' },
+      { type: 'fix', description: 'Admin tile and event editors were cut off at the top and bottom on smaller screens, hiding the Save button; they now scroll when taller than the window.' },
+    ],
+  },
+  {
     date: '2026-10-27',
     entries: [
       { type: 'feature', description: 'UI revamp — a clan member redesigned the site to fix readability complaints from the last event. The pixel-art theme has had a full visual pass (board, admin, captain, login, and changelog pages), and the Classic theme has been retired now that everyone\'s moved to the new look.' },

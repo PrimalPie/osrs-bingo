@@ -78,6 +78,7 @@ const BOSS_LIST = [
   { name: 'Theatre of Blood (Hard Mode)', keywords: ['tob hard mode','hmt','theatre of blood hard mode'] },
   { name: 'Tombs of Amascut (Expert Mode)', keywords: ['toa expert','tombs of amascut expert'] },
   { name: 'Chambers of Xeric (Challenge Mode)', keywords: ['cox cm','chambers of xeric challenge mode','challenge mode'] },
+  { name: 'The Fractured Archive',   keywords: ['fractured archive','fractured','archive','tfa'] },
 ];
 
 const SKILL_LIST = [
