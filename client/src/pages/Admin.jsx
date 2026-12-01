@@ -121,12 +121,12 @@ function TileModal({ cell, existing, onSave, onDelete, onClose }) {
 
   return (
     <div
-      style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.75)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 1000 }}
+      style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.75)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 1000, padding: '1rem', overflowY: 'auto' }}
       onClick={onClose}
     >
       <div
         className="osrs-card"
-        style={{ background: 'var(--c-1a1a2e)', border: '1px solid var(--c-0f3460)', borderRadius: 0, padding: '1.5rem', width: 420, maxWidth: '92vw' }}
+        style={{ background: 'var(--c-1a1a2e)', border: '1px solid var(--c-0f3460)', borderRadius: 0, padding: '1.5rem', width: 420, maxWidth: '92vw', margin: 'auto' }}
         onClick={e => e.stopPropagation()}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
@@ -502,8 +502,8 @@ function EventEditModal({ event, onSave, onClose }) {
   }
 
   return (
-    <div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.75)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 1000 }} onClick={onClose}>
-      <div className="osrs-card" style={{ background: 'var(--c-1a1a2e)', border: '1px solid var(--c-0f3460)', borderRadius: 0, padding: '1.5rem', width: 500, maxWidth: '94vw' }} onClick={e => e.stopPropagation()}>
+    <div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.75)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 1000, padding: '1rem', overflowY: 'auto' }} onClick={onClose}>
+      <div className="osrs-card" style={{ background: 'var(--c-1a1a2e)', border: '1px solid var(--c-0f3460)', borderRadius: 0, padding: '1.5rem', width: 500, maxWidth: '94vw', margin: 'auto' }} onClick={e => e.stopPropagation()}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
           <span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--osrs-text)' }}>Edit Event</span>
           <button style={{ background: 'none', border: 'none', color: 'var(--osrs-muted)', cursor: 'pointer', fontSize: '1.1rem' }} onClick={onClose}>✕</button>
